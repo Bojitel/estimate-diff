@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "estimate-diff"
+version = "0.1.0"
+description = "Local, auditable comparison of normalized construction estimates"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["openpyxl>=3.1.5,<4"]
+
+[project.scripts]
+estimate-diff = "estimate_diff:main"
+
+[tool.setuptools]
+py-modules = ["estimate_diff"]
